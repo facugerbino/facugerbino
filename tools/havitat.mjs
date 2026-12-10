@@ -1,7 +1,12 @@
 #!/usr/bin/env node
 // Generates the animated havitat wall used by the profile README.
 //
-//   OCTANTES_SRC=/path/to/octantes.ar node tools/havitat.mjs gris
+//   OCTANTES_SRC=../octantes.ar node tools/havitat.mjs gris
+//
+// OCTANTES_SRC defaults to a sibling octantes.ar checkout. Flags:
+//   --step 8|10|12   sampling resolution (default 8, the site's)
+//   --frame 0|1|2    write a single static boil frame
+//   --out path       output file
 //
 // The art pipeline is reused straight from octantes.ar (src/03/brush.js and
 // src/04/rooms.js), so the drawing can be regenerated when the rooms change.
